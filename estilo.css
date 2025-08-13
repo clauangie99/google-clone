@@ -1,0 +1,404 @@
+/* BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Inter, sans-serif;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    font-family: "Open Sans", sans-serif;
+    background: #ffffff;
+}
+
+/* TOP-NAV */
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 16px 16px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav ul:first-of-type a {
+    color: #5f6368;
+}
+
+nav ul:last-of-type a {
+    color: #000000; 
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Boton de Puntos Cuadrados */
+#menu-icon {
+    width: 15px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+/* Boton de Puntos Cuadrado */
+#menu-icon:hover {
+    border-radius: 70%;
+    background-position: -64px -29px;
+    background-color: rgba(6, 25, 54, 0.12);
+}
+
+/* Boton de Puntos Cuadrado */
+#menu-icon img {
+    width: 14px;
+    filter: none;
+}
+
+/* Boton de Sign In */
+#sign-in {
+    display: flex;
+    justify-content: center;
+    background: #8ab4f8;
+    border: 1px solid transparent;
+    box-shadow: none;
+    color: #202124;
+    font-weight:500;
+    font-size: 14px;
+    letter-spacing: .25px;
+    line-height: 16px;
+    min-width: 96px;
+    padding: 9px 15px;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Boton de Sign In */
+#sign-in:hover{
+    text-decoration: none;
+    background: #93baf9;
+}
+
+/* ÁREA CENTRAL */
+/* ----------------------------------------------------- */
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 150px;
+}
+
+.logo {
+    font-size: 64px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    letter-spacing: -2px;
+}
+
+/* SECCIÓN DE BUSQUEDA */
+/* ----------------------------------------------------- */
+
+/* Área donde se encuentra la Sección Busqueda: Central */
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Logo de Google */
+#google-logo {
+    width: 250px;
+    margin-bottom: 30px;
+    margin-top: 120px;
+}
+
+/* Diseño Bara de busqueda */
+#search-bar {
+    border: 1px solid #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 3;
+    min-height: 44px;
+    background: #ffffff;
+    box-shadow: 0 1px 3px 0 #383838;
+    border-radius: 24px;
+    margin: 0 auto;
+    width: auto;
+    max-width: 584px;
+    padding: 5px 8px 0 14px;
+}
+
+/* Sombra Bara de busqueda Google */
+#search-bar:hover {
+    background-color: #ffffff;
+    border-color: rgba(0, 0, 0, 0);
+}
+
+/* Sombra Bara de busqueda Google */
+#search-bar div:first-of-type {
+    display: flex;
+    align-items: center;
+    padding-right: 13px;
+    margin-top: -5px;
+    height: 46px;
+}
+
+/* Ícono de Lupa Busqueda */
+#search-bar div:first-of-type img {
+    filter: none;
+    width: 20px;
+    margin-left: 4px;
+}
+
+/* Alinea Bara de Busqueda Google */
+#search-bar div:last-of-type {
+    display: flex;
+    align-items: center;
+    margin-top: -5px;
+}
+
+#search-bar div:last-of-type img {
+    margin: auto 10px;
+}
+
+/* Bara de Busqueda Google Texto */
+textarea {
+    resize: none;
+    background-color: transparent;
+    border: none;
+    margin: 0;
+    margin-bottom: 8px;
+    padding: 0;
+    color: #3c3c3d;
+    word-wrap: break-word;
+    outline: none;
+    display: flex;
+    -webkit-tap-highlight-color: transparent;
+
+}
+
+/* TEXTO BUSCADOR DE GOOGLE Y ME SIENTO CON SUERTE */
+/* ----------------------------------------------------- */
+
+/* Texto Centrado */
+#google-btns {
+    display: flex;
+    justify-content:center;
+    margin-top: 20px;
+}
+
+/* Botones Texto Buscador Google Centrado */
+#google-btns a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    border: 1px solid transparent;
+    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+    border-radius: 4px;
+    color: #3c3c3d;
+    font-size: 14px;
+    margin: 40px 4px;
+    padding: 0 16px;
+    line-height: 27px;
+    height: 36px;
+    min-width: 56px;
+    text-align: center;
+    cursor: pointer;
+    user-select: none; 
+}
+
+#google-btns a:hover {
+    box-shadow: 0 1px rgb(23,23,23,0);
+    background-color: #eeeeee;
+    border: 1px solid #eeeeee;
+    color:#0a0a0a;
+
+}
+
+/* Ícono de Busqueda por Imágen */
+#search-bar div:last-of-type img:last-of-type {
+    filter: none;
+    width: 25px;
+    margin-left: 4px;
+}
+
+/* Ícono de Busqueda por Voz */
+#search-bar img {
+    filter: none;
+    width: 17px;
+    margin-left: 4px;
+}
+
+.search-card {
+    width: min(640px, 92%);
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    padding: 5px 10px;
+    margin-top: 20px;
+    box-shadow: 0 1px 6px rgba(32,33,36,.28);
+}
+
+.search-bar input {
+    flex: 1;
+    border: 0;
+    outline: none;
+    font-size: 16px;
+    padding: 8px;
+}
+
+.icons {
+    display: flex;
+    gap: 8px;
+    margin-left: 8px;
+}
+
+.icon-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* BOTONES */
+/* ----------------------------------------------------- */
+.buttons {
+    display: flex;
+    gap: 9px;
+    justify-content: center;
+    margin-top: 18px;
+}
+
+.btn {
+    background: #f8f9fa;
+    border: 1px solid #dadce0;
+    padding: 10px 16px;
+    border-radius: 4px;
+    color: #3c4043;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background: #ffffff;
+    padding: 14px 24px;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.footer-inner {
+    max-width: 980px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Boton de Personalizar Chrome */
+#personalizar-chrome {
+    position: fixed; 
+    bottom: 20px;    
+    right: 20px; 
+    border: 1px solid #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 3;
+    min-height: 44px;
+    background: #ffffff;
+    box-shadow: 0 1px 3px 0 #383838;
+    border-radius: 24px;
+    margin: 0 auto;
+    width: auto;
+    max-width: 210px;
+    padding: 10px 8px 0 25px;
+}
+
+/* Img Lapiz de Personalizar Chrome */
+#personalizar-chrome img {
+    margin-left: 3px;  
+    margin-right: 2px;  
+    margin-top: 3px;    
+    margin-bottom: 3px; 
+}
+
+/* Sombra Bara de busqueda Google */
+#personalizar-chrome:hover {
+    background-color: #ffffff;
+    border-color: rgba(0, 0, 0, 0);
+}
+
+/* Sombra Bara de busqueda Google */
+#personalizar-chrome div:first-of-type {
+    display: flex;
+    align-items: center;
+    padding-right: 13px;
+    margin-top: -10px;
+    height: 46px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 420px) {
+    .logo {
+        font-size: 48px;
+    }
+    .search-box {
+        padding: 8px;
+    }
+}
+
+/* RESPONSIVE */
+@media only screen and (max-width: 650px) {
+    /* Search Bar */
+    .search-bar {
+        width: 90%;
+    }
+
+    /* Footer */
+    .footer {
+        height: 150px;
+    }
+
+    .upper-footer {
+        height: 50px;
+    }
+
+    .lower-footer {
+        height: 100px;
+        flex-direction: column;
+    }
+
+}
+
